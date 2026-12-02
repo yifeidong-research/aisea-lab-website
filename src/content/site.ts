@@ -102,6 +102,8 @@ export const collaborationWays: CollaborationWay[] = [
 
 export const collaborationNote = 'Looking for something lighter first? We also run short workshops and training sessions on evaluating and operating GenAI systems responsibly \u2014 a useful starting point before committing to a larger engagement.';
 
+export const collaborationNetworkNote = 'Our collaborator network also brings recognised industry credentials in AI governance, information security and risk management \u2014 including ISO/IEC 42001 and ISO/IEC 27001 lead auditor/implementer qualifications, CISSP, CISM and CRISC \u2014 alongside the lab\u2019s own research expertise.';
+
 export const collaborationProcess = [
   'Email us with your problem, your organisation, and your timeline.',
   'A short scoping conversation to discuss goals, data and the best way to work together.',
