@@ -326,6 +326,33 @@ export const people: Profile[] = [
     photo: '/people/xu-wang.jpg',
     profileUrl: 'https://profiles.uts.edu.au/Xu.Wang',
   },
+  {
+    name: 'Nazia Mastali',
+    role: 'Collaborator; Chief Governance, Risk & AI Officer, ARISC; Senior GRC Officer (IRAP), NICE',
+    category: 'Collaborators',
+    bio: [
+      'Nazia Mastali is an information security, risk and AI governance practitioner with more than 18 years\u2019 experience in regulated industries and government. She is Chief Governance, Risk & AI Officer at ARISC, a Sydney-based GRC and cybersecurity consultancy, where she leads its practice in information security management, AI governance, privacy and certification. She is also Senior Governance, Risk & Compliance Officer (IRAP) at NICE, where she leads IRAP assessments for Australian sovereign and commercial environments.',
+      'Her current work focuses on how organisations put AI governance into practice. She is leading a dual ISO/IEC 27001 and ISO/IEC 42001 certification program for an ASX-listed pharmaceutical company across sites in Australia, the USA and Belgium. Her recent work also includes AI obligations analysis for federal government supply chains, Essential Eight maturity assessments for government agencies, and regulatory obligations frameworks spanning the SOCI Act, the Privacy Act and the Cyber Security Act 2024.',
+      'Nazia also works on the assurance side. Since 2016 she has been a third-party Lead Auditor for ISO/IEC 27001, 27701 and 42001, a SOC 2 assessor, and an RFFR (DES ISM) Lead Auditor. This gives her a practical view of how controls are designed, evidenced and tested, which helps bridge research and industry practice. Earlier in her career she held practice lead roles at CSO Group and CXO Security, consulted for Privasec and CQR Consulting, and worked as a Research Assistant at the University of Wollongong.',
+      'She holds a Master of Science in Information Security from the University of Technology Sydney. Her certifications include CISM, and she was formerly a PCI QSA.',
+      'Nazia is committed to developing the next generation of security professionals. She has been Lead Mentor in Cybersecurity Risk & Strategy at RMIT University since 2019. She is also an ISACA Sydney SheLeadsTech Ambassador, a NSW Cyber Security Innovation Node Ambassador, and a mentor and judge for the Tech Girls Movement. She was a finalist in the Women in ICT Awards (Entrepreneur) in 2022. She engages actively with her peers and the wider community on emerging technologies and security practices, especially AI and how to govern it responsibly.',
+    ],
+    photo: '/people/Nazia-mastali.jpg',
+  },
+  {
+    name: 'Sanjay Verma',
+    role: 'Collaborator; Founder and Managing Director, CyberZone Global',
+    category: 'Collaborators',
+    bio: [
+      'Sanjay Verma is Founder and Managing Director of CyberZone Global, and works as an AI Governance Advisor and Trainer. He advises boards, executives and project teams on AI governance and information security, helping organisations understand how they use AI, assign responsibility for its risks and put controls in place. He brings more than 30 years of experience across five continents, with work in cyber security and cloud transformation spanning healthcare, government, financial services and higher education. CyberZone Global is a PCI Qualified Security Assessor company, PECB partner and a CREST-accredited penetration testing provider.',
+      'Sanjay managed the ISO/IEC 42001 implementation for a healthcare company developing a high-risk AI product for patient calls, appointment scheduling and document workflows. He conducted an AI system impact assessment and established risk and governance committees. The team implemented the AI management system in 123 working days, integrating it with ISO/IEC 27001 information security practices across Europe and Australia, and the company achieved certification to both standards.',
+      'He also advised an Australian MSP/MSSP on AI governance for a platform that supports document review and provides an AI assistant, assessing the system\u2019s impact, helping align risk ownership and controls, and supporting evidence preparation for both audit stages. The client achieved ISO/IEC 42001 certification and renewed its ISO/IEC 27001 and ISO 9001 certifications.',
+      'Sanjay delivers ISO/IEC 42001 Lead Auditor and Lead Implementer courses and Certified Artificial Intelligence Professional (CAIP) training, drawing on client work to teach AI risk assessment, control documentation and audit preparation. He also teaches working professionals through RMIT Online\u2019s Future Skills program.',
+      'He serves on the AI CERTs Business Advisory Board, writes content for ISACA\u2019s AI courses, and was a panellist on ISACA\u2019s 30 Years of COBIT podcast, discussing enterprise technology governance.',
+      'Sanjay holds ISO/IEC 42001 Lead Auditor and Lead Implementer credentials, CAIP, PECB Certified AI Risk Manager, and ISACA\u2019s AAIA, AAIR and AAISM certifications. He is an authorised trainer with PECB, ISACA, ISC2, CompTIA and AI CERTs. He is a PCI Qualified Security Assessor (QSA), and his broader credentials include CISSP, CCSP, CISA, CISM, CRISC, CGEIT, CDPSE, and ISO/IEC 27001 Lead Auditor and Senior Lead Implementer.',
+    ],
+    photo: '/people/Sanjay-Verma.png',
+  },
   // add more people here
 ];
 export const publications: Publication[] = [

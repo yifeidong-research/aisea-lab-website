@@ -85,7 +85,7 @@ noted during the interim `github.io/aisea-lab-website/` period). Auto-deployed v
 - **Open security item**: the user's GitHub account password and a Personal Access Token were
   both pasted in chat during the Nov 23 migration. Repeatedly advised rotating/revoking both —
   **not yet confirmed done**. Keep raising this proactively until resolved.
-- Content: People page now has 17 entries across 4 categories (Core Members, Collaborators, PhD
+- Content: People page now has 19 entries across 4 categories (Core Members, Collaborators, PhD
   Students, Master of Research Students) with a collapsible accordion UI and `entryYear`-based
   ordering — see `productContext.md` for the full roster. Publications page has 45 real papers
   (2024–2026). Projects page still placeholder. Contact email live: `yifei.dong@uts.edu.au`,

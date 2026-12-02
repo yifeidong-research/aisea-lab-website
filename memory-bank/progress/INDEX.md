@@ -3,7 +3,20 @@
 > One line per session/follow-up unit, newest month first. Use the ID to jump directly
 > to the full detail in the matching monthly shard (`grep '\[id\]' memory-bank/progress/<month>.md`).
 
-## 2026-11
+## 2026-11 (plus Dec 2 follow-up filed in the same shard)
+- `[dec2-2]` Dec 2 2026 — added two new Collaborators: Nazia Mastali (Chief Governance, Risk & AI
+  Officer, ARISC; Senior GRC Officer (IRAP), NICE) and Sanjay Verma (Founder/MD, CyberZone
+  Global; AI Governance Advisor and Trainer) — photos supplied, no profile URL for either →
+  memory-bank/progress/2026-11.md#dec2-2
+- `[dec2-1]` Dec 2 2026 — confirmed UTS cybersecurity fully resolved the `aisealab.org` Defender
+  block: initially only `www.aisealab.org` was allowlisted, apex `aisealab.org` still blocked
+  until the user escalated; both now verified working end-to-end via Playwright MCP →
+  memory-bank/progress/2026-11.md#dec2-1
+- `[nov26-1]` Nov 26 2026 — diagnosed why `aisealab.org` was unreachable in every browser on the
+  user's UTS-managed MacBook Pro while curl/mobile/Windows VM worked fine; root cause: Microsoft
+  Defender for Endpoint "Network Protection" (MDM-managed, block mode) blocking the 3-day-old
+  domain for browser traffic only — resolved Dec 2, see `[dec2-1]` →
+  memory-bank/progress/2026-11.md#nov26-1
 - `[nov23-10]` Nov 23 2026 — expanded Collaborate page to 6 categories: added "Evaluation and
   assurance audits" + a workshop/training note, after a brainstorm prompt → filtered 5 candidate
   ideas down to the 2 strongest → memory-bank/progress/2026-11.md#nov23-10
