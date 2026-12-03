@@ -4,6 +4,23 @@
 > to the full detail in the matching monthly shard (`grep '\[id\]' memory-bank/progress/<month>.md`).
 
 ## 2026-11 (plus Dec 2 follow-up filed in the same shard)
+- `[dec3-1]` Dec 3 2026 — added Ross Paull as a new Collaborator (Industry Fellow – AI Assurance &
+  Governance, Founder/CEO nTrustus) and introduced honorary titles (Academic Fellow/Industry
+  Fellow) for all 7 Collaborators; reordered the Collaborators list →
+  memory-bank/progress/2026-11.md#dec3-1
+- `[dec2-6]` Dec 2 2026 — reordered the Collaborators section on the People page to a
+  user-specified order: RenPing Liu, Sanjay Verma, Nazia Mastali, Tieling Zhang, Xu Wang, Nick Qi
+  → memory-bank/progress/2026-11.md#dec2-6
+- `[dec2-5]` Dec 2 2026 — redesigned the favicon: retired the leftover green/lime mark (unchanged
+  since before the site's monochrome editorial redesign), replaced with a serif "A" monogram
+  matching the existing palette and typography → memory-bank/progress/2026-11.md#dec2-5
+- `[dec2-4]` Dec 2 2026 — evaluated and declined adding certification badge logos to the
+  homepage (trademark/attribution concerns, clashes with minimal aesthetic); added a text-only
+  credentials note to the Collaborate page instead → memory-bank/progress/2026-11.md#dec2-4
+- `[dec2-3]` Dec 2 2026 — git push over HTTPS failed (GitHub no longer accepts password auth);
+  generated a new SSH key pair, had the user add the public key to GitHub, switched `origin` to
+  SSH — no credential ever entered in chat, durable fix for future pushes →
+  memory-bank/progress/2026-11.md#dec2-3
 - `[dec2-2]` Dec 2 2026 — added two new Collaborators: Nazia Mastali (Chief Governance, Risk & AI
   Officer, ARISC; Senior GRC Officer (IRAP), NICE) and Sanjay Verma (Founder/MD, CyberZone
   Global; AI Governance Advisor and Trainer) — photos supplied, no profile URL for either →

@@ -12,16 +12,18 @@ evaluation, assurance and governance. Flagship programme: "From GenAI Prototypes
 Production-Ready Systems."
 
 **Local path:** `/Users/144164/Workspace/aisea-lab-website`
-**Repo (public GitHub, `origin`):** `https://github.com/yifeidong-research/aisea-lab-website.git`
-— owner account `yifeidong-research` (user's personal GitHub). This is now the **sole** git
-remote; UTS GitLab's local `origin` reference was removed on Nov 23 2026 (user: "we only need
-github as the git storage"). The GitLab **project itself was NOT deleted** — it still exists on
-UTS's servers at `https://code.research.uts.edu.au/144164/aisea-lab-website.git`, just no longer
-referenced by this local clone; deleting the remote project would need separate action (UTS
-GitLab credentials Cline doesn't have, and is irreversible) if the user ever wants that too.
+**Repo (public GitHub, `origin`):** `git@github.com:yifeidong-research/aisea-lab-website.git`
+(switched from HTTPS to SSH on Dec 2 2026 after GitHub stopped accepting the cached password
+credential — see `systemPatterns.md`'s SSH deploy note) — owner account `yifeidong-research`
+(user's personal GitHub). This is now the **sole** git remote; UTS GitLab's local `origin`
+reference was removed on Nov 23 2026 (user: "we only need github as the git storage"). The
+GitLab **project itself was NOT deleted** — it still exists on UTS's servers at
+`https://code.research.uts.edu.au/144164/aisea-lab-website.git`, just no longer referenced by
+this local clone; deleting the remote project would need separate action (UTS GitLab credentials
+Cline doesn't have, and is irreversible) if the user ever wants that too.
 **Active branch:** `main`, tracking `origin/main` (GitHub) — no branch protection configured.
-**Latest commit:** `a178b28` — "Update memory bank: document GitHub migration and open security
-items".
+**Latest commit:** `34e27df` — "Reorder Collaborators: RenPing Liu, Sanjay Verma, Nazia Mastali,
+Tieling Zhang, Xu Wang, Nick Qi".
 **Live site:** **https://www.aisealab.org** — custom domain fully configured and verified (Nov
 23 2026): DNS at Porkbun (4 A records at apex → GitHub Pages IPs `185.199.108-111.153`; CNAME
 `www` → `yifeidong-research.github.io.`), GitHub Pages custom domain set via API (`cname:

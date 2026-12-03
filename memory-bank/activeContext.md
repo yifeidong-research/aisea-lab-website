@@ -9,8 +9,28 @@
 > detail already lives in `progress/`). See `memory-bank/progress/INDEX.md` for the full
 > cross-month table of contents.
 
+## Dec 3 2026 — Index
+
+- `[dec3-1]` Added Ross Paull as a new Collaborator (Industry Fellow – AI Assurance & Governance,
+  Founder/CEO nTrustus) and introduced honorary titles (Academic Fellow for the 3 academic
+  Collaborators, Industry Fellow for the 4 industry-practitioner Collaborators, Ross included);
+  reordered the Collaborators list to RenPing Liu, Tieling Zhang, Xu Wang, Ross Paull, Sanjay
+  Verma, Nazia Mastali, Nick Qi — done → `progress/2026-11.md#dec3-1`
+
 ## Dec 2 2026 — Index
 
+- `[dec2-6]` Reordered Collaborators to: RenPing Liu, Sanjay Verma, Nazia Mastali, Tieling Zhang,
+  Xu Wang, Nick Qi (user-specified order) — done → `progress/2026-11.md#dec2-6`
+- `[dec2-5]` Redesigned the favicon: retired the leftover green/lime mark from the pre-redesign
+  color scheme, replaced with a monochrome serif "A" monogram (white on `--ink`) matching the
+  site's established editorial palette; verified legible at 16px — done →
+  `progress/2026-11.md#dec2-5`
+- `[dec2-4]` Declined to add certification badge icons to the homepage (trademark/attribution
+  risk, clashes with minimal aesthetic); added a text-only credentials note to the Collaborate
+  page instead — done → `progress/2026-11.md#dec2-4`
+- `[dec2-3]` Fixed a GitHub push failure (password auth no longer accepted) by generating a new
+  SSH key pair and switching the `origin` remote to SSH — no password/PAT ever entered in chat;
+  durable fix for future pushes from this Mac — done → `progress/2026-11.md#dec2-3`
 - `[dec2-2]` Added two new Collaborators: Nazia Mastali (ARISC / NICE, information security,
   risk and AI governance) and Sanjay Verma (CyberZone Global, AI governance advisor/trainer) —
   photos + full bios, no profile URL supplied for either — done →
@@ -21,16 +41,6 @@
   on the same ticket, IT added the second indicator; Playwright MCP re-verified both
   `https://aisealab.org` (redirects to `www` and loads) and `https://www.aisealab.org` now load
   correctly on the user's UTS-managed MacBook — done → `progress/2026-11.md#dec2-1`
-
-## Nov 26 2026 — Index
-
-- `[nov26-1]` Diagnosed why `aisealab.org` wouldn't load in any browser on the user's UTS-managed
-  MacBook Pro (Safari/Firefox/Chrome/Playwright/Chrome-DevTools-MCP all failed with
-  `ERR_SOCKET_NOT_CONNECTED`) while `curl`, mobile, and a Windows VM all worked fine — root cause:
-  Microsoft Defender for Endpoint's "Network Protection" (`network_protection_enforcement_level:
-  block`, MDM-managed by UTS) blocking the 3-day-old domain for GUI browser traffic specifically
-  (CLI tools bypass it). Site itself confirmed fully healthy — this is a local security-policy
-  block, not a hosting/DNS problem — resolved Dec 2, see `[dec2-1]` → `progress/2026-11.md#nov26-1`
 
 ### Open items carried forward from Nov 23/Dec 2
 

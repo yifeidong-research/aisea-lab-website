@@ -281,7 +281,7 @@ export const people: Profile[] = [
   },
   {
     name: 'Professor RenPing Liu',
-    role: 'Collaborator; Professor and Head of Discipline, Network & Cybersecurity, UTS',
+    role: 'Collaborator; Academic Fellow \u2013 Cybersecurity & Networks; Professor and Head of Discipline, Network & Cybersecurity, UTS',
     category: 'Collaborators',
     bio: [
       'Ren Ping Liu is a Professor and Head of Discipline of Network & Cybersecurity at the University of Technology Sydney (UTS). Since joining UTS in 2016, Professor Liu has received 28 research grants (leading 14) totalling over $10 million. As a research leader, a certified network professional, and a full stack web developer, he has delivered networking and cybersecurity solutions to a number of government agencies and industry customers. His research interests include wireless networking, IoT, and cybersecurity. He has supervised over 50 PhD students, and has over 300 research publications.',
@@ -292,8 +292,45 @@ export const people: Profile[] = [
     profileUrl: 'https://profiles.uts.edu.au/RenPing.Liu',
   },
   {
+    name: 'Professor Tieling Zhang',
+    role: 'Collaborator; Academic Fellow \u2013 Reliability Engineering; Leader, Engineering Asset Management and Systems Engineering Research Group, University of Wollongong',
+    category: 'Collaborators',
+    bio: [
+      'Tieling Zhang received a PhD degree in engineering. He has strong research expertise in data processing and modelling, system reliability engineering, condition-based maintenance and operation of wind turbines, and complex system simulation and optimisation.',
+      'He has published over 100 peer-reviewed research articles in these fields, 8 book chapters, and completed more than 20 major research projects funded by government and industry agencies. As team leader and/or project leader, his team has secured research funding of over AUD 7.0 million. He holds 6 patents (USA, EU, China) and is a recipient of three best paper awards from three international conferences.',
+      'Professor Zhang has taught at both undergraduate and postgraduate level in mechanical engineering, covering the Master of Engineering Asset Management and Master of Engineering Management programmes. He serves as leader of the Engineering Asset Management and Systems Engineering Research Group at the Faculty of Engineering and Information Sciences, University of Wollongong.',
+      'He is an invited referee for over 60 international journals, and a reviewer/technical committee member for many international conferences. He serves on the editorial board of Information and the International Journal of Systems Engineering, is academic editor for two journals (Machines and Information), and has been guest editor for three special issues across three international journals.',
+    ],
+    photo: '/people/tieling-zhang.png',
+    profileUrl: 'https://scholars.uow.edu.au/tieling-zhang',
+  },
+  {
+    name: 'Dr Xu Wang',
+    role: 'Collaborator; Academic Fellow \u2013 AI Security & Privacy; Course Director, B.Cyber (IDeA), UTS',
+    category: 'Collaborators',
+    bio: [
+      'Dr Xu Wang received his PhD degree from the University of Technology Sydney (UTS) in 2020. He led the establishment of the UTS Cyber Precinct and is currently the Course Director for the B.Cyber (IDeA).',
+      'Xu developed and currently coordinates 43010 Cyber Threat Intelligence and Incident Response, and has previously taught 41900/42000 Cryptography, 48436/32309 Digital Forensics, and 41092 Network Fundamentals. His main research interests include AI security & privacy, blockchain, cyber, and IoT.',
+      'Industry recognition: SMODS (Secure Multi-Organisational Data Sharing Platform for Emergency Response) won the 2026 NSW iAwards; Best Cyber Technician/Specialist Under 35 from the 2026 Defence & National Security Workforce Awards; CrabTrace (Crab Harvest and Regulation) won the 2025 QLD iAwards.',
+      'Academic recognition: "Split Unlearning" received the Distinguished Paper Award at ACM CCS 2025 (Taipei); "Survey on Blockchain for the Internet of Things" received the Best Review Paper from Computer Communications and was recognised as an ESI Highly Cited Paper.',
+    ],
+    photo: '/people/xu-wang.jpg',
+    profileUrl: 'https://profiles.uts.edu.au/Xu.Wang',
+  },
+  {
+    name: 'Ross Paull',
+    role: 'Collaborator; Industry Fellow \u2013 AI Assurance & Governance; Founder and CEO, nTrustus',
+    category: 'Collaborators',
+    bio: [
+      'Ross Paull is an experienced industry professional and technology entrepreneur whose career spans international financial services, regulatory technology, governance and dispute resolution. He has held senior positions with JPMorgan and ABN AMRO in Australia and the United States and co-founded businesses across financial services and digital technology.',
+      'Most recently, Ross founded nTrustus, an award-winning AI-enabled regulatory technology platform developed in collaboration with the Australian Government\u2019s NDIS Quality and Safeguards Commission and the UTS Data Science Institute. Supported by a $500,000 federal government grant, the project brought together academic research, regulatory requirements and industry needs to deliver a practical AI-enabled solution for the disability services sector.',
+      'Ross holds postgraduate qualifications in business law and dispute resolution. His professional interests include AI assurance and governance, regulatory compliance, research translation and the responsible adoption of AI in regulated industries. He is particularly interested in bridging the gap between academic research and real-world application and bringing an industry perspective to the mentoring and development of researchers.',
+    ],
+    photo: '/people/ross-paull.jpg',
+  },
+  {
     name: 'Sanjay Verma',
-    role: 'Collaborator; Founder and Managing Director, CyberZone Global',
+    role: 'Collaborator; Industry Fellow \u2013 AI Governance & Compliance; Founder and Managing Director, CyberZone Global',
     category: 'Collaborators',
     bio: [
       'Sanjay Verma is Founder and Managing Director of CyberZone Global, and works as an AI Governance Advisor and Trainer. He advises boards, executives and project teams on AI governance and information security, helping organisations understand how they use AI, assign responsibility for its risks and put controls in place. He brings more than 30 years of experience across five continents, with work in cyber security and cloud transformation spanning healthcare, government, financial services and higher education. CyberZone Global is a PCI Qualified Security Assessor company, PECB partner and a CREST-accredited penetration testing provider.',
@@ -307,7 +344,7 @@ export const people: Profile[] = [
   },
   {
     name: 'Nazia Mastali',
-    role: 'Collaborator; Chief Governance, Risk & AI Officer, ARISC; Senior GRC Officer (IRAP), NICE',
+    role: 'Collaborator; Industry Fellow \u2013 AI Risk & Governance; Chief Governance, Risk & AI Officer, ARISC; Senior GRC Officer (IRAP), NICE',
     category: 'Collaborators',
     bio: [
       'Nazia Mastali is an information security, risk and AI governance practitioner with more than 18 years\u2019 experience in regulated industries and government. She is Chief Governance, Risk & AI Officer at ARISC, a Sydney-based GRC and cybersecurity consultancy, where she leads its practice in information security management, AI governance, privacy and certification. She is also Senior Governance, Risk & Compliance Officer (IRAP) at NICE, where she leads IRAP assessments for Australian sovereign and commercial environments.',
@@ -319,34 +356,8 @@ export const people: Profile[] = [
     photo: '/people/Nazia-mastali.jpg',
   },
   {
-    name: 'Professor Tieling Zhang',
-    role: 'Collaborator; Leader, Engineering Asset Management and Systems Engineering Research Group, University of Wollongong',
-    category: 'Collaborators',
-    bio: [
-      'Tieling Zhang received a PhD degree in engineering. He has strong research expertise in data processing and modelling, system reliability engineering, condition-based maintenance and operation of wind turbines, and complex system simulation and optimisation.',
-      'He has published over 100 peer-reviewed research articles in these fields, 8 book chapters, and completed more than 20 major research projects funded by government and industry agencies. As team leader and/or project leader, his team has secured research funding of over AUD 7.0 million. He holds 6 patents (USA, EU, China) and is a recipient of three best paper awards from three international conferences.',
-      'Professor Zhang has taught at both undergraduate and postgraduate level in mechanical engineering, covering the Master of Engineering Asset Management and Master of Engineering Management programmes. He serves as leader of the Engineering Asset Management and Systems Engineering Research Group at the Faculty of Engineering and Information Sciences, University of Wollongong.',
-      'He is an invited referee for over 60 international journals, and a reviewer/technical committee member for many international conferences. He serves on the editorial board of Information and the International Journal of Systems Engineering, is academic editor for two journals (Machines and Information), and has been guest editor for three special issues across three international journals.',
-    ],
-    photo: '/people/tieling-zhang.png',
-    profileUrl: 'https://scholars.uow.edu.au/tieling-zhang',
-  },
-  {
-    name: 'Dr Xu Wang',
-    role: 'Collaborator; Course Director, B.Cyber (IDeA), UTS',
-    category: 'Collaborators',
-    bio: [
-      'Dr Xu Wang received his PhD degree from the University of Technology Sydney (UTS) in 2020. He led the establishment of the UTS Cyber Precinct and is currently the Course Director for the B.Cyber (IDeA).',
-      'Xu developed and currently coordinates 43010 Cyber Threat Intelligence and Incident Response, and has previously taught 41900/42000 Cryptography, 48436/32309 Digital Forensics, and 41092 Network Fundamentals. His main research interests include AI security & privacy, blockchain, cyber, and IoT.',
-      'Industry recognition: SMODS (Secure Multi-Organisational Data Sharing Platform for Emergency Response) won the 2026 NSW iAwards; Best Cyber Technician/Specialist Under 35 from the 2026 Defence & National Security Workforce Awards; CrabTrace (Crab Harvest and Regulation) won the 2025 QLD iAwards.',
-      'Academic recognition: "Split Unlearning" received the Distinguished Paper Award at ACM CCS 2025 (Taipei); "Survey on Blockchain for the Internet of Things" received the Best Review Paper from Computer Communications and was recognised as an ESI Highly Cited Paper.',
-    ],
-    photo: '/people/xu-wang.jpg',
-    profileUrl: 'https://profiles.uts.edu.au/Xu.Wang',
-  },
-  {
     name: 'Nick Qi',
-    role: 'Collaborator; Technology Director, FloatX; Director, AIMS Financial Group',
+    role: 'Collaborator; Industry Fellow \u2013 AI Systems & Enterprise Deployment; Technology Director, FloatX; Director, AIMS Financial Group',
     category: 'Collaborators',
     bio: [
       'Nicholas Qi is a technology leader and AI researcher with over 18 years of experience in enterprise architecture, digital transformation, cloud platforms and emerging technologies, with a background spanning Deloitte, Optus, NSW Health and the financial services sector.',

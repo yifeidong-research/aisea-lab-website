@@ -20,6 +20,22 @@ like `/_astro/...`/`/people/` don't work under a subpath, only under a true doma
 Revisit Azure only if the user explicitly asks to add/switch to it later — it is not a pending
 blocker on anything anymore.
 
+## Git push authentication: SSH key, not cached HTTPS password/PAT (Dec 2026)
+On Dec 2 2026 a routine `git push` over the existing HTTPS `origin` remote failed with `Invalid
+username or token. Password authentication is not supported for Git operations.` — the
+credential cached during the Nov 23 migration had expired or was never actually cached (no
+matching entry in the macOS keychain). Rather than asking the user to paste a password or PAT in
+chat again (the exact pattern that created the still-open credential-rotation item from Nov 23),
+Cline generated a brand-new SSH key pair locally (`ssh-keygen -t ed25519 -f
+~/.ssh/id_ed25519_github`), had the user add only the **public** key (not a secret, safe to share
+anywhere) via `https://github.com/settings/ssh/new`, trusted GitHub's host key via `ssh-keyscan`
+into `known_hosts` (proper verification, not disabled), and switched `origin` from
+`https://github.com/...` to `git@github.com:yifeidong-research/aisea-lab-website.git` via `git
+remote set-url`. **This is now the standing authentication method for this repo** — future
+pushes from this Mac need no further credential entry, and the user can revoke the key any time
+from GitHub's SSH settings without touching any other credential. Prefer this SSH approach over
+re-pasting a password/PAT if push auth ever fails again on this or another machine.
+
 ## GitHub token handling: never persist in remote URLs, remove immediately after use (Nov 2026)
 When a user-supplied fine-grained PAT is needed for a one-off push or API call (e.g. the GitHub
 migration, or configuring Pages' custom domain/HTTPS), the pattern for *git* operations
@@ -165,7 +181,35 @@ support, (2) Evaluation and assurance audits, (3) Industry-sponsored PhD candida
 grant applications, (5) Visiting researchers and research collaborators, (6) Community and
 translational research support.
 
-## Content management: single TypeScript data file, no CMS (Nov 2026)
+## Collaborators: lab-granted honorary titles (Academic Fellow / Industry Fellow) (Dec 2026)
+When adding Ross Paull as a new Collaborator with a requested honorary title ("Industry Fellow –
+AI Assurance & Governance"), the user asked Cline to also (1) decide his display-order placement
+among the existing Collaborators, and (2) retroactively choose an honorary title for each of the
+other 6 Collaborators, none of whom had one before. Cline proposed a scheme and confirmed it with
+the user (plan-mode question) before applying it. **Decision: two title tracks**, assigned by
+each person's actual primary institutional status (never invented, always based on their existing
+confirmed bio facts):
+- **"Academic Fellow – <domain>"** for Collaborators who are themselves university academics
+  (RenPing Liu, Tieling Zhang, Xu Wang — professors/course directors at UTS or UOW).
+- **"Industry Fellow – <domain>"** for industry practitioners (Sanjay Verma, Nazia Mastali, Nick
+  Qi, and Ross Paull).
+
+Each `role` field now reads `"Collaborator; <Honorary Title> – <domain>; <pre-existing job
+title/org>"` — the title is prepended, not a replacement for the existing job-title text.
+**Display order** places the three UTS/UOW academics first (RenPing Liu, Tieling Zhang, Xu Wang),
+then **Ross Paull**, then the remaining industry advisors (Sanjay Verma, Nazia Mastali, Nick Qi).
+Ross is grouped with the academics rather than the pure industry advisors specifically because his
+nTrustus project is a *direct, funded collaboration with the UTS Data Science Institute itself*
+(an NDIS Quality and Safeguards Commission partnership backed by a $500,000 federal grant) — a
+stronger institutional tie than the other industry Collaborators' general AI-governance advisory
+relationships, even though his own professional role is industry (hence "Industry Fellow", not
+"Academic Fellow"). This title scheme is now the standing convention for any future Collaborator
+added to the People page — ask the user which track fits (academic vs industry) and propose a
+specific domain-focused title drawn from their real, confirmed background, never invent
+credentials. See `productContext.md`'s Collaborators section for the full current roster/order and
+`progress/2026-11.md#dec3-1` for the full session narrative.
+
+
 All editable content (mission, research themes, people, publications, projects, contact email)
 lives in `src/content/site.ts`, imported by the `.astro` page templates. Deliberately chosen over
 a CMS (SaaS or git-based like Decap/TinaCMS) because: (1) content update frequency is low for a
@@ -186,6 +230,22 @@ section dividers instead of colored boxes/cards, no decorative hero graphic, squ
 photo corners with a subtle grayscale filter — closer to how MIT CSAIL/Stanford HAI/DeepMind
 research pages read. All content/structure preserved; this was a CSS + minimal markup pass only.
 Responsive breakpoints: 53rem, 43rem, 25rem (defined in `src/styles/global.css`).
+
+## Favicon: retired the leftover original-colour-scheme mark for a serif monogram (Dec 2026)
+`public/favicon.svg` was never updated during the visual-design redesign above — it remained the
+original forest-green (`#173a33`) background with a lime (`#e2f391`) cross-and-dot mark, visibly
+clashing once every other page moved to the monochrome ink-on-white palette. User asked for a
+redesign and, since a favicon is SVG (vector code, not a photo), Cline wrote it directly rather
+than needing an AI image tool (a ready-to-paste ChatGPT prompt was still prepared as a fallback
+in case the user preferred that route). **Decision: a plain serif capital "A" monogram** (white
+`<text>` on `#111111`, same `Georgia, 'Times New Roman', serif` fallback stack as the site CSS,
+inside the existing `rx="8"` rounded square) — chosen over an alternative three-node-cycle mark
+(echoing the Research page's three-theme diagram) specifically because thin connected-line art
+loses legibility at real favicon size (16px), whereas a single bold letterform stays crisp; also
+extends the header's existing serif "Lab" brand-badge language rather than introducing a second,
+unrelated symbol. Verified via a temporary local HTTP server + Playwright screenshot at
+256/64/32/16px before committing (Playwright cannot load `file://` URLs directly, so a throwaway
+`python3 -m http.server` was used instead).
 
 ## Research page diagram: AI-generated minimal line-art, embedded beside text not as a
 standalone banner (Nov 2026)
