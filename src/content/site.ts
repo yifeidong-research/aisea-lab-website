@@ -281,7 +281,7 @@ export const people: Profile[] = [
   },
   {
     name: 'Professor RenPing Liu',
-    role: 'Collaborator; Academic Fellow \u2013 Cybersecurity & Networks; Professor and Head of Discipline, Network & Cybersecurity, UTS',
+    role: 'Academic Fellow \u2013 Cybersecurity & Networks; Professor and Head of Discipline, Network & Cybersecurity, UTS',
     category: 'Collaborators',
     bio: [
       'Ren Ping Liu is a Professor and Head of Discipline of Network & Cybersecurity at the University of Technology Sydney (UTS). Since joining UTS in 2016, Professor Liu has received 28 research grants (leading 14) totalling over $10 million. As a research leader, a certified network professional, and a full stack web developer, he has delivered networking and cybersecurity solutions to a number of government agencies and industry customers. His research interests include wireless networking, IoT, and cybersecurity. He has supervised over 50 PhD students, and has over 300 research publications.',
@@ -293,7 +293,7 @@ export const people: Profile[] = [
   },
   {
     name: 'Professor Tieling Zhang',
-    role: 'Collaborator; Academic Fellow \u2013 Reliability Engineering; Leader, Engineering Asset Management and Systems Engineering Research Group, University of Wollongong',
+    role: 'Academic Fellow \u2013 Reliability Engineering; Leader, Engineering Asset Management and Systems Engineering Research Group, University of Wollongong',
     category: 'Collaborators',
     bio: [
       'Tieling Zhang received a PhD degree in engineering. He has strong research expertise in data processing and modelling, system reliability engineering, condition-based maintenance and operation of wind turbines, and complex system simulation and optimisation.',
@@ -306,7 +306,7 @@ export const people: Profile[] = [
   },
   {
     name: 'Dr Xu Wang',
-    role: 'Collaborator; Academic Fellow \u2013 AI Security & Privacy; Course Director, B.Cyber (IDeA), UTS',
+    role: 'Academic Fellow \u2013 AI Security & Privacy; Course Director, B.Cyber (IDeA), UTS',
     category: 'Collaborators',
     bio: [
       'Dr Xu Wang received his PhD degree from the University of Technology Sydney (UTS) in 2020. He led the establishment of the UTS Cyber Precinct and is currently the Course Director for the B.Cyber (IDeA).',
@@ -319,7 +319,7 @@ export const people: Profile[] = [
   },
   {
     name: 'Ross Paull',
-    role: 'Collaborator; Industry Fellow \u2013 AI Assurance & Governance; Founder and CEO, nTrustus',
+    role: 'Industry Fellow \u2013 AI Assurance & Governance; Founder and CEO, nTrustus',
     category: 'Collaborators',
     bio: [
       'Ross Paull is an experienced industry professional and technology entrepreneur whose career spans international financial services, regulatory technology, governance and dispute resolution. He has held senior positions with JPMorgan and ABN AMRO in Australia and the United States and co-founded businesses across financial services and digital technology.',
@@ -330,7 +330,7 @@ export const people: Profile[] = [
   },
   {
     name: 'Sanjay Verma',
-    role: 'Collaborator; Industry Fellow \u2013 AI Governance & Compliance; Founder and Managing Director, CyberZone Global',
+    role: 'Industry Fellow \u2013 AI Governance & Compliance; Founder and Managing Director, CyberZone Global',
     category: 'Collaborators',
     bio: [
       'Sanjay Verma is Founder and Managing Director of CyberZone Global, and works as an AI Governance Advisor and Trainer. He advises boards, executives and project teams on AI governance and information security, helping organisations understand how they use AI, assign responsibility for its risks and put controls in place. He brings more than 30 years of experience across five continents, with work in cyber security and cloud transformation spanning healthcare, government, financial services and higher education. CyberZone Global is a PCI Qualified Security Assessor company, PECB partner and a CREST-accredited penetration testing provider.',
@@ -344,7 +344,7 @@ export const people: Profile[] = [
   },
   {
     name: 'Nazia Mastali',
-    role: 'Collaborator; Industry Fellow \u2013 AI Risk & Governance; Chief Governance, Risk & AI Officer, ARISC; Senior GRC Officer (IRAP), NICE',
+    role: 'Industry Fellow \u2013 AI Risk & Governance; Chief Governance, Risk & AI Officer, ARISC; Senior GRC Officer (IRAP), NICE',
     category: 'Collaborators',
     bio: [
       'Nazia Mastali is an information security, risk and AI governance practitioner with more than 18 years\u2019 experience in regulated industries and government. She is Chief Governance, Risk & AI Officer at ARISC, a Sydney-based GRC and cybersecurity consultancy, where she leads its practice in information security management, AI governance, privacy and certification. She is also Senior Governance, Risk & Compliance Officer (IRAP) at NICE, where she leads IRAP assessments for Australian sovereign and commercial environments.',
@@ -357,7 +357,7 @@ export const people: Profile[] = [
   },
   {
     name: 'Nick Qi',
-    role: 'Collaborator; Industry Fellow \u2013 AI Systems & Enterprise Deployment; Technology Director, FloatX; Director, AIMS Financial Group',
+    role: 'Industry Fellow \u2013 AI Systems & Enterprise Deployment; Technology Director, FloatX; Director, AIMS Financial Group',
     category: 'Collaborators',
     bio: [
       'Nicholas Qi is a technology leader and AI researcher with over 18 years of experience in enterprise architecture, digital transformation, cloud platforms and emerging technologies, with a background spanning Deloitte, Optus, NSW Health and the financial services sector.',

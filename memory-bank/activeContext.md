@@ -15,7 +15,9 @@
   Founder/CEO nTrustus) and introduced honorary titles (Academic Fellow for the 3 academic
   Collaborators, Industry Fellow for the 4 industry-practitioner Collaborators, Ross included);
   reordered the Collaborators list to RenPing Liu, Tieling Zhang, Xu Wang, Ross Paull, Sanjay
-  Verma, Nazia Mastali, Nick Qi — done → `progress/2026-11.md#dec3-1`
+  Verma, Nazia Mastali, Nick Qi; same-day follow-up removed the redundant "Collaborator;" prefix
+  from every Collaborator's `role` string (category already shown as the section heading) — done
+  → `progress/2026-11.md#dec3-1`
 
 ## Dec 2 2026 — Index
 

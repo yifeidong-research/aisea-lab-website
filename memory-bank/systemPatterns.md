@@ -194,8 +194,12 @@ confirmed bio facts):
 - **"Industry Fellow – <domain>"** for industry practitioners (Sanjay Verma, Nazia Mastali, Nick
   Qi, and Ross Paull).
 
-Each `role` field now reads `"Collaborator; <Honorary Title> – <domain>; <pre-existing job
-title/org>"` — the title is prepended, not a replacement for the existing job-title text.
+Each `role` field now reads `"<Honorary Title> – <domain>; <pre-existing job title/org>"` — the
+title is prepended, not a replacement for the existing job-title text. (A same-day follow-up
+removed the redundant leading `"Collaborator; "` text that was initially also prepended: the
+"Collaborators" `<h2>` section heading on the People page, and the `category` field itself,
+already convey that — matching how Core Members' `role` strings never repeat their own category
+either.)
 **Display order** places the three UTS/UOW academics first (RenPing Liu, Tieling Zhang, Xu Wang),
 then **Ross Paull**, then the remaining industry advisors (Sanjay Verma, Nazia Mastali, Nick Qi).
 Ross is grouped with the academics rather than the pure industry advisors specifically because his

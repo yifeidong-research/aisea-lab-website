@@ -140,25 +140,28 @@ batch of additions)
 after Core Members, before PhD Students, in display order). As of Dec 3 2026, each `role` string
 carries a lab-granted honorary title: "Academic Fellow – <domain>" for Collaborators who are
 themselves university academics, "Industry Fellow – <domain>" for industry practitioners — see
-`systemPatterns.md` for the full rationale. Display order below is also the on-page order.
-1. **Professor RenPing Liu** — Collaborator; Academic Fellow – Cybersecurity & Networks;
-   Professor and Head of Discipline, Network & Cybersecurity, UTS. UTS profile:
-   `profiles.uts.edu.au/RenPing.Liu`. Photo: `renping-liu.jpg` (downloaded from the UTS profile
-   `/thumbnail` endpoint — this one actually was JPEG already, just saved with no extension;
-   renamed directly, no conversion needed).
-2. **Professor Tieling Zhang** — Collaborator; Academic Fellow – Reliability Engineering; Leader,
-   Engineering Asset Management and Systems Engineering Research Group, University of
-   Wollongong. Profile: `scholars.uow.edu.au/tieling-zhang`. Photo: `tieling-zhang.png`
-   (downloaded from the UOW scholars profile `/thumbnail` endpoint — was already a genuine PNG
-   despite the URL having no extension; saved directly, no conversion needed).
-3. **Dr Xu Wang** — Collaborator; Academic Fellow – AI Security & Privacy; Course Director,
-   B.Cyber (IDeA), UTS. UTS profile: `profiles.uts.edu.au/Xu.Wang`. Photo: `xu-wang.jpg`
-   (downloaded from the UTS profile `/thumbnail` endpoint — it returned WebP despite the URL
-   having no extension; converted to JPEG with macOS `sips` to match the convention of the other
-   photo files).
-4. **Ross Paull** — Collaborator; Industry Fellow – AI Assurance & Governance; Founder and CEO,
-   nTrustus. Added Dec 3 2026. No `profileUrl` supplied. Photo: `ross-paull.jpg` (supplied by the
-   user as `ross_paull.jpg`, renamed to match the hyphenated filename convention). Bio covers his
+`systemPatterns.md` for the full rationale. The `role` string no longer repeats the word
+"Collaborator" (removed same day as a follow-up cleanup — the "Collaborators" `<h2>` section
+heading on the People page, and the `category` field itself, already convey that, matching how
+Core Members' `role` strings never repeat their own category either). Display order below is also
+the on-page order.
+1. **Professor RenPing Liu** — Academic Fellow – Cybersecurity & Networks; Professor and Head of
+   Discipline, Network & Cybersecurity, UTS. UTS profile: `profiles.uts.edu.au/RenPing.Liu`.
+   Photo: `renping-liu.jpg` (downloaded from the UTS profile `/thumbnail` endpoint — this one
+   actually was JPEG already, just saved with no extension; renamed directly, no conversion
+   needed).
+2. **Professor Tieling Zhang** — Academic Fellow – Reliability Engineering; Leader, Engineering
+   Asset Management and Systems Engineering Research Group, University of Wollongong. Profile:
+   `scholars.uow.edu.au/tieling-zhang`. Photo: `tieling-zhang.png` (downloaded from the UOW
+   scholars profile `/thumbnail` endpoint — was already a genuine PNG despite the URL having no
+   extension; saved directly, no conversion needed).
+3. **Dr Xu Wang** — Academic Fellow – AI Security & Privacy; Course Director, B.Cyber (IDeA),
+   UTS. UTS profile: `profiles.uts.edu.au/Xu.Wang`. Photo: `xu-wang.jpg` (downloaded from the UTS
+   profile `/thumbnail` endpoint — it returned WebP despite the URL having no extension; converted
+   to JPEG with macOS `sips` to match the convention of the other photo files).
+4. **Ross Paull** — Industry Fellow – AI Assurance & Governance; Founder and CEO, nTrustus.
+   Added Dec 3 2026. No `profileUrl` supplied. Photo: `ross-paull.jpg` (supplied by the user as
+   `ross_paull.jpg`, renamed to match the hyphenated filename convention). Bio covers his
    JPMorgan/ABN AMRO background and founding nTrustus — an AI-enabled regulatory technology
    platform built in collaboration with the Australian Government's NDIS Quality and Safeguards
    Commission and the UTS Data Science Institute, supported by a $500,000 federal grant. Placed
@@ -166,13 +169,13 @@ themselves university academics, "Industry Fellow – <domain>" for industry pra
    Collaborators) specifically because his nTrustus project is a direct, funded collaboration
    with the UTS Data Science Institute itself — see `systemPatterns.md`/`progress/2026-11.md#dec3-1`
    for the full placement rationale.
-5. **Sanjay Verma** — Collaborator; Industry Fellow – AI Governance & Compliance; Founder and
-   Managing Director, CyberZone Global.
-6. **Nazia Mastali** — Collaborator; Industry Fellow – AI Risk & Governance; Chief Governance,
-   Risk & AI Officer, ARISC; Senior GRC Officer (IRAP), NICE.
+5. **Sanjay Verma** — Industry Fellow – AI Governance & Compliance; Founder and Managing
+   Director, CyberZone Global.
+6. **Nazia Mastali** — Industry Fellow – AI Risk & Governance; Chief Governance, Risk & AI
+   Officer, ARISC; Senior GRC Officer (IRAP), NICE.
 7. **Nick Qi** — moved here from Core Members (see above entry #4) — same bio/photo, only the
-   `category` and role prefix ("Collaborator; Industry Fellow – AI Systems & Enterprise
-   Deployment; ...") changed.
+   `category` and role prefix ("Industry Fellow – AI Systems & Enterprise Deployment; ...")
+   changed.
 
 ## Publications (`src/content/site.ts` → `publications`)
 45 entries, ALL 2024–2026 papers found via CrossRef for Fang Chen/YiFei Dong/Kun Yu's ORCID IDs
