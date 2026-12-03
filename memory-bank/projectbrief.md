@@ -22,8 +22,8 @@ GitLab **project itself was NOT deleted** — it still exists on UTS's servers a
 this local clone; deleting the remote project would need separate action (UTS GitLab credentials
 Cline doesn't have, and is irreversible) if the user ever wants that too.
 **Active branch:** `main`, tracking `origin/main` (GitHub) — no branch protection configured.
-**Latest commit:** `6344555` — "Add Ross Paull as Collaborator; introduce Academic/Industry Fellow
-honorary titles".
+**Latest commit:** `b301c76` — "Remove redundant 'Collaborator;' prefix from Collaborators' role
+strings".
 **Live site:** **https://www.aisealab.org** — custom domain fully configured and verified (Nov
 23 2026): DNS at Porkbun (4 A records at apex → GitHub Pages IPs `185.199.108-111.153`; CNAME
 `www` → `yifeidong-research.github.io.`), GitHub Pages custom domain set via API (`cname:
